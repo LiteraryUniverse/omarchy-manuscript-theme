@@ -1,28 +1,38 @@
-# Literary Universe Light — colors.toml
+# Literary Universe Light — colors.toml (Omarchy Quattro schema)
 # Art Nouveau: warm ivory, sepia ink, muted sage, soft gold, LU magenta
 
-accent              = "#C4963A"
-cursor              = "#A12577"
-foreground          = "#3A2E28"
-background          = "#F7F2EA"
-selection_foreground = "#F7F2EA"
+mode = "light"
+
+accent = "#C4963A"
+selection = "#E6DCC8"
+muted = "#A08A76"
+
+background = "#F7F2EA"
+dark_background = "#EDE5D8"
+darker_background = "#E2D8C8"
+lighter_background = "#EFE8DC"
+
+foreground = "#3A2E28"
+dark_foreground = "#8A7362"
+light_foreground = "#5C4A3E"
+bright_foreground = "#2A211C"
+
+red = "#B84C3A"
+yellow = "#C4963A"
+orange = "#C0703A"
+green = "#6B8C6A"
+cyan = "#5F8A76"
+blue = "#0575BC"
+magenta = "#A12577"
+brown = "#7B5B45"
+
+bright_red = "#B84C3A"
+bright_yellow = "#C4963A"
+bright_green = "#6B8C6A"
+bright_cyan = "#5F8A76"
+bright_blue = "#0575BC"
+bright_magenta = "#A12577"
+
+# Terminal text selection keeps the LU magenta identity
 selection_background = "#A12577"
-
-color0  = "#3A2E28"
-color1  = "#B84C3A"
-color2  = "#6B8C6A"
-color3  = "#C4963A"
-color4  = "#0575BC"
-color5  = "#A12577"
-color6  = "#7A9E8C"
-color7  = "#D6C9B8"
-color8  = "#6B5A4E"
-color9  = "#D4604A"
-color10 = "#82A880"
-color11 = "#DDB04E"
-color12 = "#3A9AD4"
-color13 = "#C44090"
-color14 = "#96B8A8"
-color15 = "#F7F2EA"
-
-icons_theme = "Yaru-olive"
+selection_foreground = "#F7F2EA"

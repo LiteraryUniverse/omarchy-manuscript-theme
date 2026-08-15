@@ -20,5 +20,5 @@ every tool is an invitation to create.
 ## Installation
 
 ```bash
-omarchy-theme-install https://github.com/StorytellerCZ/Literary-Universe/omarchy-themes/lu-light
+omarchy theme install https://github.com/LiteraryUniverse/omarchy-manuscript-theme
 ```

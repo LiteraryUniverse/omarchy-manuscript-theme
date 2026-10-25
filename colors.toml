@@ -4,6 +4,9 @@
 mode = "light"
 
 accent = "#C4963A"
+# Dusty sage of the pressed botanical border
+hyprland_active_border = "#6B8C6A"
+hyprland_inactive_border = "rgba(A08A7699)"
 selection = "#E6DCC8"
 muted = "#A08A76"
 

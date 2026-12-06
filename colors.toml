@@ -3,7 +3,7 @@
 
 mode = "light"
 
-accent = "#C4963A"
+accent = "#A12577"
 # Dusty sage of the pressed botanical border
 hyprland_active_border = "#6B8C6A"
 hyprland_inactive_border = "rgba(A08A7699)"
@@ -21,7 +21,7 @@ light_foreground = "#5C4A3E"
 bright_foreground = "#2A211C"
 
 red = "#B84C3A"
-yellow = "#C4963A"
+yellow = "#9C7428"
 orange = "#C0703A"
 green = "#6B8C6A"
 cyan = "#5F8A76"
@@ -30,7 +30,7 @@ magenta = "#A12577"
 brown = "#7B5B45"
 
 bright_red = "#B84C3A"
-bright_yellow = "#C4963A"
+bright_yellow = "#9C7428"
 bright_green = "#6B8C6A"
 bright_cyan = "#5F8A76"
 bright_blue = "#0575BC"

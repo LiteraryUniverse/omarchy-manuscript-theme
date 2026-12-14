@@ -23,15 +23,22 @@ every tool is an invitation to create.
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-manuscript-theme
 ```
 
+## A World in Ink
+
+[![A World in Ink wallpaper](backgrounds/00-a-world-in-ink.jpg)](backgrounds/intros/00-a-world-in-ink.mp4)
+
+Luca Ulstane sketches a planet. Lunea Unariel follows the ink as their story sails off the page in a paper boat.
+[Watch the intro](backgrounds/intros/00-a-world-in-ink.mp4).
+
+This is the first wallpaper on a fresh install. If Omarchy remembers another
+background, press `SUPER+CTRL+SPACE` and choose `00-a-world-in-ink.jpg`.
+
 ## Art Nouveau · Swan Lake
 
 [![Swan Lake wallpaper](backgrounds/01-swan-lake.jpg)](backgrounds/intros/01-swan-lake.mp4)
 
 The swan’s neck and the stems of the water lilies echo the same long curve. A gold ripple spreads across the lake as the illustration appears.
 [Watch the intro](backgrounds/intros/01-swan-lake.mp4).
-
-This is the first wallpaper on a fresh install. If Omarchy remembers another
-background, press `SUPER+CTRL+SPACE` and choose `01-swan-lake.jpg`.
 
 ## Paper Sea
 
@@ -40,7 +47,7 @@ background, press `SUPER+CTRL+SPACE` and choose `01-swan-lake.jpg`.
 An ink wash reveals a paper boat and a ripple spreads across the water. [Watch the intro](backgrounds/intros/paper-sea.mp4).
 
 With Manuscript active, press `SUPER+CTRL+SPACE` and choose `paper-sea.jpg`.
-Omarchy remembers the selection. Both scenes and the LU designs (bg1, bg2, bg4)
+Omarchy remembers the selection. All three scenes and the LU designs (bg1, bg2, bg4)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.

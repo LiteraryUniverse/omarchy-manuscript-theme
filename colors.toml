@@ -39,3 +39,6 @@ bright_magenta = "#A12577"
 # Terminal text selection keeps the LU magenta identity
 selection_background = "#A12577"
 selection_foreground = "#F7F2EA"
+
+# Sage detailing against the magenta Papercraft icons.
+icon_mark = "#567054"

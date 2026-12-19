@@ -40,6 +40,13 @@ background, press `SUPER+CTRL+SPACE` and choose `00-a-world-in-ink.jpg`.
 The swan’s neck and the stems of the water lilies echo the same long curve. A gold ripple spreads across the lake as the illustration appears.
 [Watch the intro](backgrounds/intros/01-swan-lake.mp4).
 
+## Valley at Dawn
+
+[![Valley at Dawn wallpaper](backgrounds/valley-at-dawn.jpg)](backgrounds/intros/valley-at-dawn.mp4)
+
+A traveler follows the sunlit path between towers of books. The first light of day reaches the far hills.
+[Watch the intro](backgrounds/intros/valley-at-dawn.mp4).
+
 ## Paper Sea
 
 [![Paper Sea wallpaper](backgrounds/paper-sea.jpg)](backgrounds/intros/paper-sea.mp4)
@@ -47,7 +54,7 @@ The swan’s neck and the stems of the water lilies echo the same long curve. A 
 An ink wash reveals a paper boat and a ripple spreads across the water. [Watch the intro](backgrounds/intros/paper-sea.mp4).
 
 With Manuscript active, press `SUPER+CTRL+SPACE` and choose `paper-sea.jpg`.
-Omarchy remembers the selection. All three scenes and the LU designs (bg1, bg2, bg4)
+Omarchy remembers the selection. All four scenes and the LU designs (bg1, bg2, bg4)
 have silent 2.4-second intros that play once on desktop login and when switching
 to the wallpaper. Use `omarchy theme bg intro disable` to keep the stills or
 `omarchy theme bg intro enable` to restore motion.

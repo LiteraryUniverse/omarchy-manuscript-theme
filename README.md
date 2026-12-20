@@ -23,6 +23,15 @@ every tool is an invitation to create.
 omarchy theme install https://github.com/LiteraryUniverse/omarchy-manuscript-theme
 ```
 
+## Matching cursors
+
+This theme includes [static](cursors/LU-Manuscript-static.tar.gz) and
+[animated](cursors/LU-Manuscript-animated.tar.gz) Hyprcursor and Xcursor packs.
+For automatic switching with the active Omarchy theme, use the
+[LU cursor installer](https://github.com/LiteraryUniverse/lu-omarchy#optional-cursors).
+For manual installation, extract one pack into `~/.local/share/icons`
+and select `LU-Manuscript` in your cursor settings.
+
 ## A World in Ink
 
 [![A World in Ink wallpaper](backgrounds/00-a-world-in-ink.jpg)](backgrounds/intros/00-a-world-in-ink.mp4)
